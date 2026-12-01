@@ -1,0 +1,20 @@
+{
+  "name": "w3lib",
+  "package": "w3lib",
+  "version": "1.0.0",
+  "title": "مكتبة w3lib — أدوات الويب للغة APL",
+  "description": "أدوات الويب. كلمات عربية للغة APL تلف حزمة w3lib.",
+  "entry": "w3lib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "w3lib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "w3lib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-w3lib"
+}
